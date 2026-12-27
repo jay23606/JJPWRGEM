@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## 0.8.4 — 2026-12-27
+
+### Fixed
+
+- [a17bbbd](https://github.com/20jasper/JJPWRGEM/commit/a17bbbdbb443b23dab65491fb426d7ad1fa22efe) end formatted output with the configured end of line instead of always `\n`.
+- [15e5c52](https://github.com/20jasper/JJPWRGEM/commit/15e5c527d9389951b4e9668099e57d057ab17332) jsonlines fixes no longer affect future lines when trailing content is detected
+- [da983fc](https://github.com/20jasper/JJPWRGEM/commit/da983fcea7a175cde9fd641edc8315b97a0ee378) fix a language server crash when folding an unclosed object or array that ends in a non-ASCII character.
+- [b5b0b28](https://github.com/20jasper/JJPWRGEM/commit/b5b0b28d32d771e71c881205fb1bcb03b6c5bb93) suggest fixes for unfinished numbers such as `1e`, `1.` and `-` when whitespace or a comment follows
+- [15e5c52](https://github.com/20jasper/JJPWRGEM/commit/15e5c527d9389951b4e9668099e57d057ab17332) context for deep nesting is limited to the value that goes too deep instead of everything
+
 ## 0.8.3 — 2026-12-25
 
 ### Fixed
